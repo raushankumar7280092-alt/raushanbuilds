@@ -48,6 +48,14 @@ I'm passionate about software development, modern web technologies, and Artifici
 - 💼 LinkedIn: https://www.linkedin.com/in/raushan-kumar-27ba06430/
 - 🐙 GitHub: https://github.com/raushankumar7280092-alt
 
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=raushankumar7280092-alt&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=raushankumar7280092-alt&layout=compact&theme=tokyonight)
 ---
 
 ⭐ Thanks for visiting my profile!
